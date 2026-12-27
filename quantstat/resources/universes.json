@@ -1,0 +1,6 @@
+{
+ "Archive": {"market":"US","start":"2005-01-01","end":"2013-03-02","benchmark":"","groups":{"Technology":["AAPL","GOOG","IBM","MSFT"]}},
+ "US equities": {"market":"US","start":"2017-01-01","end":"2026-01-01","benchmark":"SPY","groups":{"Beverages":["KO","PEP"],"Banks":["BAC","JPM","WFC","C"],"Energy":["CVX","XOM","COP"],"Payments":["MA","V"],"Retail":["HD","LOW"],"Semiconductors":["NVDA","AMD","INTC"]}},
+ "US funds": {"market":"US","start":"2017-01-01","end":"2026-01-01","benchmark":"SPY","groups":{"US large cap":["IVV","VOO","SPYM"],"US broad":["VTI","ITOT","SCHB"],"Gold":["GLD","IAU"],"US technology":["XLK","VGT"]}},
+ "NSE equities": {"market":"IN","start":"2017-01-01","end":"2026-01-01","benchmark":"^NSEI","groups":{"Banks":["HDFCBANK.NS","ICICIBANK.NS","AXISBANK.NS","KOTAKBANK.NS"],"IT services":["TCS.NS","INFY.NS","WIPRO.NS","HCLTECH.NS"],"Autos":["M&M.NS","MARUTI.NS"],"Consumer":["HINDUNILVR.NS","ITC.NS","BRITANNIA.NS"]}}
+}

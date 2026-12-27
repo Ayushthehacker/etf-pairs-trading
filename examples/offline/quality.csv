@@ -1,0 +1,5 @@
+ticker,raw,duplicate,invalid,valid,stale,extreme,status,missing,missing_pct
+AAPL,2054,0,0,2054,0,0,ok,0,0.0
+GOOG,2054,0,0,2054,0,0,ok,0,0.0
+IBM,2054,0,0,2054,0,0,ok,0,0.0
+MSFT,2054,0,0,2054,0,0,ok,0,0.0

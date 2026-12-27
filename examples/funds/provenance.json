@@ -1,0 +1,34 @@
+{
+  "source": "Yahoo Finance via yfinance",
+  "symbols": [
+    "IVV",
+    "VOO",
+    "SPYM",
+    "VTI",
+    "ITOT",
+    "SCHB",
+    "GLD",
+    "IAU",
+    "XLK",
+    "VGT",
+    "SPY"
+  ],
+  "start": "2017-01-01",
+  "end_exclusive": "2026-01-01",
+  "retrieved_utc": "2026-12-27T17:59:45.881780+00:00",
+  "sha256": "a8969cfedb0d652cf1d983c806a9072707e3a437367aabf564a0abff642cc067",
+  "snapshot": ".cache/5c9bbebeac2a675032fd/20261227T175945881780Z",
+  "groups": {
+    "IVV": "US large cap",
+    "VOO": "US large cap",
+    "SPYM": "US large cap",
+    "VTI": "US broad",
+    "ITOT": "US broad",
+    "SCHB": "US broad",
+    "GLD": "Gold",
+    "IAU": "Gold",
+    "XLK": "US technology",
+    "VGT": "US technology"
+  },
+  "benchmark": "SPY"
+}

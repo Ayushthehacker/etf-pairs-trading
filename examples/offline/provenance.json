@@ -1,0 +1,21 @@
+{
+  "source": "Quandl WIKI / bokeh_sampledata 2026.3 \u00b7 CSV stocks.csv.gz 5abadf99b2d394f920120a27de6f0df129859d71d4cfb0bf661bcc99446ab1fd",
+  "symbols": [
+    "AAPL",
+    "GOOG",
+    "IBM",
+    "MSFT"
+  ],
+  "start": "2005-01-01",
+  "end_exclusive": "2013-03-02",
+  "retrieved_utc": "2026-12-27T17:59:36.040842+00:00",
+  "sha256": "98be8f68218756b2d52bd596f98ba64bafc4b6a58cdb69401e9ffececb119f13",
+  "snapshot": ".cache/ce27023bb57727dc7ae4/20261227T175936040842Z",
+  "groups": {
+    "AAPL": "Technology",
+    "GOOG": "Technology",
+    "IBM": "Technology",
+    "MSFT": "Technology"
+  },
+  "benchmark": ""
+}
